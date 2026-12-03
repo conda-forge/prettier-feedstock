@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.10.1"
+  version: "3.10.2"
 
 package:
   name: prettier
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/prettier/prettier/archive/refs/tags/${{ version }}.tar.gz
-  sha256: e4b1e352073305b661e3d24e67bf575dc2a8114578e8600d2f8355ed2ee85370
+  sha256: 9b727e8ca0762e86782924db5b7733bf43a597281c45e0f0c769ddb9a38a7e9b
 
 build:
   number: 0
